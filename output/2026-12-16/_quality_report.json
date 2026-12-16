@@ -1,13 +1,13 @@
 [
   {
-    "file": "output/2026-12-16/01_kospi-5000-crisis_naver.md",
-    "title": "코스피 5000선에서 살아남기: SK하이닉스 자사주 매입 종료가 주는 의미",
+    "file": "output/2026-12-16/01_url-slug-korean-56_naver.md",
+    "title": "‘킹달러’에 외인 엑소더스까지…원·달러 환율 1350원 돌파",
     "seo_type": "naver",
     "checks": [
       {
         "label": "제목 길이",
         "status": "pass",
-        "detail": "41자 — 적절합니다."
+        "detail": "33자 — 적절합니다."
       },
       {
         "label": "메타 디스크립션",
@@ -32,50 +32,7 @@
       {
         "label": "본문 분량",
         "status": "warn",
-        "detail": "약 2613자 — 조금 더 늘리는 걸 권장."
-      },
-      {
-        "label": "가독성(문단 길이)",
-        "status": "warn",
-        "detail": "500자 넘는 긴 문단 1개 발견 — 문단을 더 짧게 나누는 걸 권장."
-      }
-    ],
-    "status": "pass"
-  },
-  {
-    "file": "output/2026-12-16/01_kospi-5000-crisis_google.md",
-    "title": "20조원 ‘하이닉스 방파제’ 소진… ‘코스피 5000’ 살얼음판",
-    "seo_type": "google",
-    "checks": [
-      {
-        "label": "제목 길이",
-        "status": "pass",
-        "detail": "35자 — 적절합니다."
-      },
-      {
-        "label": "메타 디스크립션",
-        "status": "warn",
-        "detail": "80자 — 권장 100~160자."
-      },
-      {
-        "label": "소제목(H2) 구조",
-        "status": "pass",
-        "detail": "9개."
-      },
-      {
-        "label": "태그 개수",
-        "status": "pass",
-        "detail": "20개."
-      },
-      {
-        "label": "이미지",
-        "status": "warn",
-        "detail": "본문에 이미지가 없습니다."
-      },
-      {
-        "label": "본문 분량",
-        "status": "warn",
-        "detail": "약 2753자 — 조금 더 늘리는 걸 권장."
+        "detail": "약 2417자 — 조금 더 늘리는 걸 권장."
       },
       {
         "label": "가독성(문단 길이)",
@@ -86,51 +43,8 @@
     "status": "pass"
   },
   {
-    "file": "output/2026-12-16/02_seoul-rent-increase_naver.md",
-    "title": "서울 집값 오름세는 멈추었지만, 월세는 사상 첫 170만원 돌파!",
-    "seo_type": "naver",
-    "checks": [
-      {
-        "label": "제목 길이",
-        "status": "pass",
-        "detail": "36자 — 적절합니다."
-      },
-      {
-        "label": "메타 디스크립션",
-        "status": "info",
-        "detail": "없음 (이 글 형식엔 필수 아님)."
-      },
-      {
-        "label": "소제목(H2) 구조",
-        "status": "pass",
-        "detail": "9개."
-      },
-      {
-        "label": "태그 개수",
-        "status": "pass",
-        "detail": "20개."
-      },
-      {
-        "label": "이미지",
-        "status": "warn",
-        "detail": "본문에 이미지가 없습니다."
-      },
-      {
-        "label": "본문 분량",
-        "status": "warn",
-        "detail": "약 2581자 — 조금 더 늘리는 걸 권장."
-      },
-      {
-        "label": "가독성(문단 길이)",
-        "status": "pass",
-        "detail": "문단 길이 적절."
-      }
-    ],
-    "status": "pass"
-  },
-  {
-    "file": "output/2026-12-16/02_seoul-rent-increase_google.md",
-    "title": "서울 집값 오름세 꺾였는데…월세는 사상 첫 170만원 돌파",
+    "file": "output/2026-12-16/01_url-slug-korean-56_google.md",
+    "title": "‘킹달러’에 외인 엑소더스…원·달러 환율 1350원 뚫었다",
     "seo_type": "google",
     "checks": [
       {
@@ -141,7 +55,7 @@
       {
         "label": "메타 디스크립션",
         "status": "warn",
-        "detail": "64자 — 권장 100~160자."
+        "detail": "67자 — 권장 100~160자."
       },
       {
         "label": "소제목(H2) 구조",
@@ -161,7 +75,7 @@
       {
         "label": "본문 분량",
         "status": "warn",
-        "detail": "약 2729자 — 조금 더 늘리는 걸 권장."
+        "detail": "약 2802자 — 조금 더 늘리는 걸 권장."
       },
       {
         "label": "가독성(문단 길이)",
@@ -172,8 +86,8 @@
     "status": "pass"
   },
   {
-    "file": "output/2026-12-16/03_korean-economy-growth_naver.md",
-    "title": "‘4% 성장’ 눈앞 둔 韓… 장단기 금리 역전, 경기침체 신호?",
+    "file": "output/2026-12-16/02_url-slug-korean-49_naver.md",
+    "title": "연말정산 공제·감면 확대, 맞벌이·다자녀 가구의 세금 부담 완화",
     "seo_type": "naver",
     "checks": [
       {
@@ -203,8 +117,8 @@
       },
       {
         "label": "본문 분량",
-        "status": "pass",
-        "detail": "약 3009자."
+        "status": "warn",
+        "detail": "약 2918자 — 조금 더 늘리는 걸 권장."
       },
       {
         "label": "가독성(문단 길이)",
@@ -215,8 +129,94 @@
     "status": "pass"
   },
   {
-    "file": "output/2026-12-16/03_korean-economy-growth_google.md",
-    "title": "‘4% 성장’ 눈앞 둔 韓… 장단기 금리 역전, 경기침체 신호?",
+    "file": "output/2026-12-16/02_url-slug-korean-49_google.md",
+    "title": "연말정산 공제·감면 확대… 맞벌이·다자녀 가구 부담 완화",
+    "seo_type": "google",
+    "checks": [
+      {
+        "label": "제목 길이",
+        "status": "pass",
+        "detail": "31자 — 적절합니다."
+      },
+      {
+        "label": "메타 디스크립션",
+        "status": "warn",
+        "detail": "54자 — 권장 100~160자."
+      },
+      {
+        "label": "소제목(H2) 구조",
+        "status": "pass",
+        "detail": "9개."
+      },
+      {
+        "label": "태그 개수",
+        "status": "pass",
+        "detail": "20개."
+      },
+      {
+        "label": "이미지",
+        "status": "warn",
+        "detail": "본문에 이미지가 없습니다."
+      },
+      {
+        "label": "본문 분량",
+        "status": "warn",
+        "detail": "약 2880자 — 조금 더 늘리는 걸 권장."
+      },
+      {
+        "label": "가독성(문단 길이)",
+        "status": "pass",
+        "detail": "문단 길이 적절."
+      }
+    ],
+    "status": "pass"
+  },
+  {
+    "file": "output/2026-12-16/03_url-slug-korean-60_naver.md",
+    "title": "외인 돌아오나… 코스피 ‘곱버스’·코스닥 ‘레버리지’ 동시 베팅",
+    "seo_type": "naver",
+    "checks": [
+      {
+        "label": "제목 길이",
+        "status": "pass",
+        "detail": "35자 — 적절합니다."
+      },
+      {
+        "label": "메타 디스크립션",
+        "status": "info",
+        "detail": "없음 (이 글 형식엔 필수 아님)."
+      },
+      {
+        "label": "소제목(H2) 구조",
+        "status": "pass",
+        "detail": "9개."
+      },
+      {
+        "label": "태그 개수",
+        "status": "pass",
+        "detail": "20개."
+      },
+      {
+        "label": "이미지",
+        "status": "warn",
+        "detail": "본문에 이미지가 없습니다."
+      },
+      {
+        "label": "본문 분량",
+        "status": "warn",
+        "detail": "약 2764자 — 조금 더 늘리는 걸 권장."
+      },
+      {
+        "label": "가독성(문단 길이)",
+        "status": "warn",
+        "detail": "500자 넘는 긴 문단 1개 발견 — 문단을 더 짧게 나누는 걸 권장."
+      }
+    ],
+    "status": "pass"
+  },
+  {
+    "file": "output/2026-12-16/03_url-slug-korean-60_google.md",
+    "title": "외인 돌아오나… 코스피 ‘곱버스’·코스닥 ‘레버리지’ 동시 베팅",
     "seo_type": "google",
     "checks": [
       {
@@ -227,7 +227,7 @@
       {
         "label": "메타 디스크립션",
         "status": "warn",
-        "detail": "76자 — 권장 100~160자."
+        "detail": "73자 — 권장 100~160자."
       },
       {
         "label": "소제목(H2) 구조",
@@ -247,7 +247,7 @@
       {
         "label": "본문 분량",
         "status": "pass",
-        "detail": "약 3152자."
+        "detail": "약 3012자."
       },
       {
         "label": "가독성(문단 길이)",
